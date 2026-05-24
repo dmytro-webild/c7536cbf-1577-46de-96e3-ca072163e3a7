@@ -10,7 +10,7 @@ import FooterCard from '@/components/sections/footer/FooterCard';
 import HeroLogo from '@/components/sections/hero/HeroLogo';
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
 import ProductCardOne from '@/components/sections/product/ProductCardOne';
-import TestimonialCardOne from '@/components/sections/testimonial/TestimonialCardOne';
+import TestimonialCardFifteen from '@/components/sections/testimonial/TestimonialCardFifteen';
 import { Car, Clock, Instagram, Leaf } from "lucide-react";
 
 export default function LandingPage() {
@@ -97,18 +97,14 @@ export default function LandingPage() {
   </div>
 
   <div id="testimonials" data-section="testimonials">
-      <TestimonialCardOne
-      animationType="blur-reveal"
-      textboxLayout="split"
-      gridVariant="three-columns-all-equal-width"
+      <TestimonialCardFifteen
+      testimonial="공간이 정말 아름답고, 브런치 맛도 최고예요. 주말마다 찾게 되는 저희 가족의 힐링 명소입니다."
+      rating={5}
+      author="김지영"
+      avatars={[{ src: "http://img.b2bpic.net/free-photo/two-female-friends-enjoying-cup-coffee-together_58466-16795.jpg", alt: "고객님" }]}
+      ratingAnimation="blur-reveal"
+      avatarsAnimation="blur-reveal"
       useInvertedBackground={false}
-      testimonials={[
-        { id: "t1", name: "김지영", role: "고객", company: "안팎", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/two-female-friends-enjoying-cup-coffee-together_58466-16795.jpg" },
-        { id: "t2", name: "이민준", role: "고객", company: "단골", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/hipster-happy-coffee-business-lifestyle_1303-2345.jpg" },
-        { id: "t3", name: "박서연", role: "고객", company: "방문객", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-waitress-standing-with-disposable-coffee-cup_107420-12314.jpg" },
-      ]}
-      title="고객 후기"
-      description="많은 사랑을 받는 공간입니다."
     />
   </div>
 
